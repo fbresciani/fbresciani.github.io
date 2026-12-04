@@ -1,39 +1,25 @@
-# OINK Starter — the only site configuration file.
-# Change the two marked values first; everything else builds as-is.
-
-title: &siteTitle Project Name # CHANGE ME: one shared title for every language
-baseURL: https://example.org/ # CHANGE ME: canonical production URL
-defaultContentLanguage: en
+# Minimal single-language profile. Copy this file to ../hugo.yaml to use it.
+title: Codice In Viaggio
+baseURL: https://fbresciani.github.io/
+defaultContentLanguage: it
+disableLanguages: [en]
 enableGitInfo: true
 enableRobotsTXT: true
 enableEmoji: true
 timeZone: UTC
 
 languages:
-  en:
-    label: English
-    locale: en-US
+  it:
+    label: Italiano
+    locale: it
     weight: 1
-    title: *siteTitle
+    title: Codice in viaggio
     params:
-      description: Documentation, updates, and guides for your project.
-  zh:
-    label: 简体中文
-    locale: zh-CN
-    weight: 2
-    title: *siteTitle
-    hasCJKLanguage: true
-    params:
-      description: 你的项目文档、动态与指南。
-  fr:
-    label: Français
-    locale: fr-FR
-    weight: 3
-    title: *siteTitle
-    params:
-      description: Documentation, actualités et guides de votre projet.
+      description: Programmazione, Trasporto pubblico e altro...
+  # Keep disabled languages declared so Hugo recognizes .zh.md and .fr.md as
+  # translations instead of treating them as duplicate English pages.
+  
 
-# OINK's Markdown components depend on these three Goldmark settings.
 markup:
   goldmark:
     renderer:
@@ -53,11 +39,12 @@ outputs:
 params:
   offline_search: true
   copyright:
-    authors: Project contributors
+    authors: FBresciani
     from_year: 2026
   footer_center_info: ''
+  github_repo: https://github.com/fbresciani/codiceinviaggio
+  logo: icons/logo.png
   ui:
-    compare: true
     preset: paper
     preset_menu: [paper, slate, ink, terminal]
     dark_mode: true
@@ -66,44 +53,16 @@ params:
     sidebar_menu_foldable: true
     sidebar_icon_policy: groups
     backlinks: true
-    # theme_color: '#245f94'
-    # typography: system
-    # image_zoom: true
-    # share: [mastodon, linkedin, email, copy]
-    # feedback:
-    #   enable: true
-    #   reasons: true
 
-  # Optional repository links. Uncomment after creating your own repository.
-  # github_repo: https://github.com/OWNER/REPOSITORY
-  # github_branch: main
-
-  # Optional brand assets. The starter already supplies a neutral logo.
-  # logo: icons/logo.svg
-  # wordmark: icons/wordmark.svg
-
-  # Optional Giscus comments. Nothing is loaded until the entire block is set.
-  # comments:
-  #   enable: true
-  #   type: giscus
-  #   giscus:
-  #     repo: OWNER/REPOSITORY
-  #     repoId: R_xxxxxxxxxx
-  #     category: Announcements
-  #     categoryId: DIC_xxxxxxxxxx
-  #     mapping: pathname
-  #     inputPosition: bottom
-  #     theme: auto
-  #     loading: lazy
-
-  # Optional layout choice. Theme defaults remain active while commented.
-  # page_width: wide
-
-# Optional Google Analytics. Production builds only; previews stay untracked.
-# services:
-#   googleAnalytics:
-#     id: G-XXXXXXXXXX
+taxonomies:
+  tag: tags
+  category: categories
+  serie: series
+  author: authors
 
 module:
   imports:
     - path: github.com/pgsty/oink
+  hugoVersion:
+    extended: true
+    min: 0.168.0

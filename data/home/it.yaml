@@ -1,0 +1,30 @@
+sections: [hero, cards  ]
+
+hero:
+  eyebrow: Trasporto pubblico e programmazione
+  title_lines:
+    - words: [{ text: Codice in viaggio }]
+  image:
+    light: images/codiceinviaggio.png
+  lead: "Il mio angolo sul Web dedicato alle mie passioni: Trasporto Pubblico, Programmazione e altro ancora"
+  
+  actions:
+    - { label: Leggi il blog, url: blog/, icon: fa-solid fa-blog, style: primary }
+    - { label: Consulta i tutorial (in fase di lavorazione), url: tutorial/, icon: fa-solid fa-arrow-right, style: ghost }
+
+cards:
+  eyebrow: Cosa troverete
+  title: Sezioni di Codice in Viaggio
+  columns: 3
+  items:
+    - title: Blog
+      desc:  Articoli e notizie sul mondo del trasporto pubblico e della programmazione
+      icon: fa-solid fa-pen-nib
+      url: blog/
+    - title: Tutorial
+      desc: Tutoria e corsi su linguaggi di programmazione e strumenti informatici
+      icon: fa-solid fa-book-open
+      url: Tutorial/
+    
+
+
