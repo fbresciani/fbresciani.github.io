@@ -31,23 +31,23 @@ Nell'ultimo decennio si è tuttavia assistito a un modesto ritorno d'interesse. 
 La tabella seguente riassume la situazione attuale delle reti tranviarie in Giappone. Nei prossimi mesi scriverò vari articoli che presenteranno alcune delle reti più significative. Gli articoli saranno direttamente accessibili con link dalla suddetta tabella
 
 
-| Città | Impresa esercente | num. linee | lunghezza (km) |
+| Città | Impresa esercente | Num. linee | Lunghezza (km) |
 | ------ | --------------------------| :------: | ----------: |
 Hakodate |  Hakodate-shi Kōtsūkyoku (Ufficio dei trasporti della città di Hakodate) | 2 | 11
-Hiroshima | Hiroshima Dentetsu Kabushiki-gaisha (società per azioni della ferrovia elettrica di Hiroshima) | 8 | 35
+Hiroshima | Hiroshima Dentetsu Kabushiki-gaisha (Società per azioni della ferrovia elettrica di Hiroshima) | 8 | 35
 Kagoshima | Kagoshima-shi Kōtsūkyoku (Ufficio dei trasporti della città di Kagoshima) | 2 | 13
 Kōchi | Tosaden Kōtsū (Trasporti Tosaden) | 2 | 25
-Kumamoto | Kumamoto-shi Kōtsūkyoku (Ufficio dei trasporti di Kumamoto) | 2 | 12
-Kyōto |  Keifuku Denki Tetsudō Kabushiki-gaisha (società per azioni della ferrovia elettrica Keifuku[^keyfuku]) | 2 | 11
-Kyōto/Otsū | Keihan Denki Tetsudō Kabushiki-gaisha (società per azioni della ferrovia elettrica Keihan[^keyhan]) | 2 | 22
+Kumamoto | Kumamoto-shi Kōtsūkyoku (Ufficio dei trasporti della città di Kumamoto) | 2 | 12
+Kyōto |  Keifuku Denki Tetsudō Kabushiki-gaisha (Società per azioni della ferrovia elettrica Keifuku[^keyfuku]) | 2 | 11
+Kyōto/Otsū | Keihan Denki Tetsudō Kabushiki-gaisha (Società per azioni della ferrovia elettrica Keihan[^keyhan]) | 2 | 22
 Matsuyama | Iyo tetsudō kabushiki gaisha (Società per azioni della ferrovia Iyo) | 5 | 10
 Nagasaki | Nagasaki Denki Kidō (Rete elettrica di Nagasaki) | 4 | 12
-Okayama | Okayama Denki Kidō  (rete elettrica di Okayama) | 2 | 5
-Ōsaka | Hankai  Hankai Denki Kidō Kabushiki Gaisha (società per azioni della rete elettrica Hankai[^hankai]) | 2 | 18
+Okayama | Okayama Denki Kidō  (Rete elettrica di Okayama) | 2 | 5
+Ōsaka | Hankai  Hankai Denki Kidō Kabushiki Gaisha (Società per azioni della rete elettrica Hankai[^hankai]) | 2 | 18
 Sapporo | Sapporo-shi Kōtsūkyoku (Ufficio dei trasporti della città di Sapporo) | 1 | 9
 Takaoka | Man'yōsen Kabushiki-gaisha (Società per azioni della linea Man'yō) | 1 | 13
 Tōkyō |  Tōkyō-to Kōtsūkyoku (Ufficio dei trasporti della metropoli di Tōkyō) | 1 | 12
-Tōkyō | Tōkyō Kyūkō Dentetsu Kabushiki-gaisha (società per azioni della ferrovia elettrica rapida di Tōkyō ma è anche nota più semplicemente come Tokyo Dentetsu, ferrovia elettrica Tōkyū, ma è molto usata una denominazione in inglese, Tokyu Corporation) | 1 | 5
+Tōkyō | Tōkyō Kyūkō Dentetsu Kabushiki-gaisha (Società per azioni della ferrovia elettrica rapida di Tōkyō ma è anche nota più semplicemente come Tokyo Dentetsu, Ferrovia elettrica Tōkyū, o anche usando la denominazione inglese Tokyu Corporation) | 1 | 5
 Toyama | Toyama Chiyō Tetsudō (Ferrovia regionale di Toyama) | 3 | 7
 Toyama | Toyama Light Rail Kabushiki-gaisha (Società per azioni della light rail di Toyama) | 1 | 8
 Toyohashi | Toyohashi Tetsudō (Ferrovia di Toyohashi) | 2 | 5
